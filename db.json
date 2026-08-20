@@ -1,0 +1,140 @@
+{
+  "applications": [
+    {
+      "id": "1",
+      "company": "Google",
+      "role": "Frontend Developer",
+      "status": "offer",
+      "appliedDate": "2026-08-01",
+      "updatedAt": "2026-08-20T00:57:22.874Z",
+      "notes": "Applied through LinkedIn."
+    },
+    {
+      "id": "2",
+      "company": "Microsoft",
+      "role": "Junior Frontend Developer",
+      "status": "applied",
+      "appliedDate": "2026-07-28",
+      "updatedAt": "2026-07-28",
+      "notes": "Recruiter contacted me for an initial screening."
+    },
+    {
+      "id": "3",
+      "company": "Amazon",
+      "role": "React Developer",
+      "status": "interview",
+      "appliedDate": "2026-07-20",
+      "updatedAt": "2026-07-20",
+      "notes": "Technical interview scheduled."
+    },
+    {
+      "id": "4",
+      "company": "Meta",
+      "role": "Frontend Engineer",
+      "status": "applied",
+      "appliedDate": "2026-07-15",
+      "updatedAt": "2026-07-15",
+      "notes": "Application was rejected."
+    },
+    {
+      "id": "5",
+      "company": "IBM",
+      "role": "Web Developer",
+      "status": "screening",
+      "appliedDate": "2026-08-05",
+      "updatedAt": "2026-08-05",
+      "notes": "Applied through the company website."
+    },
+    {
+      "id": "6",
+      "company": "Vodafone",
+      "role": "Frontend Developer",
+      "status": "offer",
+      "appliedDate": "2026-07-30",
+      "updatedAt": "2026-07-30",
+      "notes": "Waiting for HR response."
+    },
+    {
+      "id": "7",
+      "company": "Orange",
+      "role": "Junior React Developer",
+      "status": "interview",
+      "appliedDate": "2026-07-18",
+      "updatedAt": "2026-07-18",
+      "notes": "Completed the HR interview."
+    },
+    {
+      "id": "8",
+      "company": "Dell",
+      "role": "Software Engineer",
+      "status": "screening",
+      "appliedDate": "2026-07-10",
+      "updatedAt": "2026-08-20T00:30:30.052Z",
+      "notes": "Received an offer and reviewing the details."
+    },
+    {
+      "id": "9",
+      "company": "Instabug",
+      "role": "Frontend Develope",
+      "status": "rejected",
+      "appliedDate": "2026-08-08",
+      "updatedAt": "2026-08-08",
+      "notes": "Portfolio and GitHub profile included."
+    },
+    {
+      "id": "10",
+      "company": "Careem",
+      "role": "React Developer",
+      "status": "rejected",
+      "appliedDate": "2026-07-05",
+      "updatedAt": "2026-08-20T00:58:32.328Z",
+      "notes": "Rejected after the technical assessment."
+    },
+    {
+      "id": "11",
+      "company": "Amazon",
+      "role": "UI Developer",
+      "status": "screening",
+      "appliedDate": "2026-08-03",
+      "updatedAt": "2026-08-03",
+      "notes": "Recruiter reviewing my application."
+    },
+    {
+      "id": "12",
+      "company": "Siemens",
+      "role": "Frontend Engineer",
+      "status": "interview",
+      "appliedDate": "2026-07-25",
+      "updatedAt": "2026-07-25",
+      "notes": "Technical interview next week."
+    },
+    {
+      "id": "13",
+      "company": "Talabat",
+      "role": "Junior Frontend Developer",
+      "status": "rejected",
+      "appliedDate": "2026-08-10",
+      "updatedAt": "2026-08-20T00:57:28.073Z",
+      "notes": "Applied with my updated CV."
+    },
+    {
+      "id": "14",
+      "company": "IBM",
+      "role": "React Developer",
+      "status": "offer",
+      "appliedDate": "2026-07-12",
+      "updatedAt": "2026-07-12",
+      "notes": "Received a job offer."
+    },
+    {
+      "id": "15",
+      "company": "Microsoft",
+      "role": "Frontend Intern",
+      "status": "applied",
+      "appliedDate": "2026-06-28",
+      "updatedAt": "2026-08-20T00:35:22.905Z",
+      "notes": "Position was filled."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

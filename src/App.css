@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #f4f5f7;
+  color: #172b4d;
+}
+
+h1 {
+  padding: 20px 24px 0;
+  margin: 0;
+}
+
+/* ---------- Stats ---------- */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 24px;
+}
+
+.stats p {
+  margin: 0;
+  background: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  font-size: 14px;
+}
+
+/* ---------- Filters ---------- */
+.filters {
+  display: flex;
+  gap: 10px;
+  padding: 0 24px 16px;
+}
+
+.filters select,
+.filters input {
+  padding: 8px 10px;
+  border: 1px solid #dfe1e6;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.filters input {
+  flex: 1;
+  max-width: 300px;
+}
+
+/* ---------- Board ---------- */
+.board {
+  display: flex;
+  gap: 16px;
+  padding: 0 24px 24px;
+  overflow-x: auto;
+  align-items: flex-start;
+}
+.column.applied {
+  border-top: 4px solid #dfe1e6;
+}
+.column.screening {
+  border-top: 4px solid #ffab00;
+}
+.column.interview {
+  border-top: 4px solid #0052cc;
+}
+.column.offer {
+  border-top: 4px solid #36b37e;
+}
+.column.rejected {
+  border-top: 4px solid #de350b;
+}
+
+.column {
+  background-color: #ebecf0;
+  border-radius: 8px;
+  padding: 12px;
+  min-width: 260px;
+  flex: 1;
+}
+
+.column h2 {
+  font-size: 15px;
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #dfe1e6;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #5e6c84;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background: white;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.card button {
+  margin-top: 8px;
+  margin-right: 6px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #0052cc;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #0747a6;
+}
+
+.card button[type='button']:last-child {
+  background-color: #ebecf0;
+  color: #172b4d;
+}
+
+.card form input,
+.card form select {
+  width: 100%;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  border: 1px solid #dfe1e6;
+  border-radius: 4px;
+  font-size: 14px;
+}
